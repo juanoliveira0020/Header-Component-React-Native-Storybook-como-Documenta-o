@@ -1,82 +1,54 @@
-📘 Header Reutilizável com Storybook (React Native)
-📌 Descrição da Atividade
+Header Reutilizável com Storybook (React Native)
+Descrição
 
-Este projeto tem como objetivo a criação de um componente Header reutilizável em React Native, utilizando o Storybook on-device como ferramenta de documentação e visualização dos componentes.
+Este projeto consiste na criação de um componente Header reutilizável em React Native, utilizando Storybook on-device para documentação e visualização do componente.
 
-O Storybook permite visualizar o componente de forma isolada, além de testar variações e alterar propriedades (props) dinamicamente.
+Objetivo
 
-🎯 Objetivos
+Criar um componente reutilizável
 
-Criar um componente Header reutilizável
+Utilizar props para personalização
 
-Utilizar props para personalização do componente
+Documentar o componente com Storybook
 
-Documentar o componente com Storybook on-device
+Exibir variações do componente
 
-Criar stories demonstrando variações do Header
+Componente Header
 
-Permitir edição das props diretamente no Storybook
+Props:
 
-🧩 Componente Header
+° title (string): texto do título
 
-O componente Header possui as seguintes propriedades:
+° showButton (boolean): exibe ou oculta o botão
 
-Prop	Tipo	Descrição
-title	string	Título exibido no Header
-showButton	boolean	Define se o botão de ação será exibido
-Exemplo de uso:
-<Header title="Meu App" showButton={true} />
-📚 Storybook
+Storybook
 
-O Storybook foi configurado no modo on-device, permitindo que o componente seja visualizado diretamente no aplicativo (Expo Go ou emulador).
+O Storybook foi configurado no modo on-device, permitindo:
 
-Stories criadas:
+° Visualização do Header isoladamente
 
-Default: Header apenas com título
+° Alteração das props em tempo real
 
-ComBotao: Header com título e botão de ação
+° Exibição de diferentes variações do componente
 
-As props podem ser alteradas em tempo real através dos Controls do Storybook.
+⚠️ O Storybook on-device não é exibido no navegador.
 
-🗂 Estrutura do Projeto
-header-storybook/
-├─ .storybook/
-│  ├─ index.ts
-│  ├─ main.ts
-│  └─ preview.ts
-├─ app/
-│  └─ (tabs)/
-│     └─ index.tsx
-├─ components/
-│  └─ Header/
-│     ├─ Header.tsx
-│     └─ Header.stories.tsx
-├─ package.json
-└─ README.md
-▶️ Como Executar o Projeto
-1️⃣ Instalar dependências
+Execução do Projeto
 npm install
-2️⃣ Executar o projeto
 npx expo start
-3️⃣ Visualizar o Storybook
 
-Abrir o app no Expo Go (celular)
+Execute no Expo Go ou em um emulador.
 
-Ou em um emulador Android / iOS
+Tecnologias
 
-⚠️ Observação:
-O Storybook utilizado é on-device, portanto não funciona no navegador (localhost).
+° React Native
 
-🛠 Tecnologias Utilizadas
+° Expo
 
-React Native
+° TypeScript
 
-Expo
+° Storybook
 
-TypeScript
+Conclusão
 
-Storybook (on-device)
-
-✅ Conclusão
-
-Com este projeto, foi possível criar e documentar um componente reutilizável utilizando o Storybook, facilitando a visualização, testes e manutenção de componentes em aplicações React Native.
+O projeto demonstra a criação e documentação de um componente reutilizável utilizando Storybook, facilitando testes e reutilização em aplicações React Native.
