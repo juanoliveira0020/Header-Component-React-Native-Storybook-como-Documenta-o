@@ -1,50 +1,82 @@
-# Welcome to your Expo app 👋
+📘 Header Reutilizável com Storybook (React Native)
+📌 Descrição da Atividade
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Este projeto tem como objetivo a criação de um componente Header reutilizável em React Native, utilizando o Storybook on-device como ferramenta de documentação e visualização dos componentes.
 
-## Get started
+O Storybook permite visualizar o componente de forma isolada, além de testar variações e alterar propriedades (props) dinamicamente.
 
-1. Install dependencies
+🎯 Objetivos
 
-   ```bash
-   npm install
-   ```
+Criar um componente Header reutilizável
 
-2. Start the app
+Utilizar props para personalização do componente
 
-   ```bash
-   npx expo start
-   ```
+Documentar o componente com Storybook on-device
 
-In the output, you'll find options to open the app in a
+Criar stories demonstrando variações do Header
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Permitir edição das props diretamente no Storybook
 
-You can start developing by editing the files inside the **app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+🧩 Componente Header
 
-## Get a fresh project
+O componente Header possui as seguintes propriedades:
 
-When you're ready, run:
+Prop	Tipo	Descrição
+title	string	Título exibido no Header
+showButton	boolean	Define se o botão de ação será exibido
+Exemplo de uso:
+<Header title="Meu App" showButton={true} />
+📚 Storybook
 
-```bash
-npm run reset-project
-```
+O Storybook foi configurado no modo on-device, permitindo que o componente seja visualizado diretamente no aplicativo (Expo Go ou emulador).
 
-This command will move the starter code to the **app-example** directory and create a blank **app** directory where you can start developing.
+Stories criadas:
 
-## Learn more
+Default: Header apenas com título
 
-To learn more about developing your project with Expo, look at the following resources:
+ComBotao: Header com título e botão de ação
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+As props podem ser alteradas em tempo real através dos Controls do Storybook.
 
-## Join the community
+🗂 Estrutura do Projeto
+header-storybook/
+├─ .storybook/
+│  ├─ index.ts
+│  ├─ main.ts
+│  └─ preview.ts
+├─ app/
+│  └─ (tabs)/
+│     └─ index.tsx
+├─ components/
+│  └─ Header/
+│     ├─ Header.tsx
+│     └─ Header.stories.tsx
+├─ package.json
+└─ README.md
+▶️ Como Executar o Projeto
+1️⃣ Instalar dependências
+npm install
+2️⃣ Executar o projeto
+npx expo start
+3️⃣ Visualizar o Storybook
 
-Join our community of developers creating universal apps.
+Abrir o app no Expo Go (celular)
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Ou em um emulador Android / iOS
+
+⚠️ Observação:
+O Storybook utilizado é on-device, portanto não funciona no navegador (localhost).
+
+🛠 Tecnologias Utilizadas
+
+React Native
+
+Expo
+
+TypeScript
+
+Storybook (on-device)
+
+✅ Conclusão
+
+Com este projeto, foi possível criar e documentar um componente reutilizável utilizando o Storybook, facilitando a visualização, testes e manutenção de componentes em aplicações React Native.
